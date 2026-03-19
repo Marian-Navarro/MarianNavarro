@@ -5,9 +5,13 @@
 ### Biological Sciences Major • Psychology Minor • Data Analytics • Neurodegenerative Research
 
 <!-- Accent badges in Indigo/Emerald -->
-<img alt="Affiliation" src="https://img.shields.io/badge/affiliation-Florida International University-4F46E5?style=for-the-badge">
-<img alt="Current Research" src="https://img.shields.io/badge/current research-NASA AWG%20%7C%20Mitochondria Subgroup-10B981?style=for-the-badge">
-
+<a href="https://www.fiu.edu/" target="_blank">
+  <img alt="Affiliation" src="https://img.shields.io/badge/affiliation-Florida International University-4F46E5?style=for-the-badge">
+</a>
+&nbsp;
+<a href="https://github.com/OpenScienceDataRepo/Brain_AWG">
+  <img alt="Current Research" src="https://img.shields.io/badge/current research-NASA AWG%20%7C%20Mitochondria Subgroup-10B981?style=for-the-badge">
+</a>
 <br/>
 
 <!-- SOCIALS -->
